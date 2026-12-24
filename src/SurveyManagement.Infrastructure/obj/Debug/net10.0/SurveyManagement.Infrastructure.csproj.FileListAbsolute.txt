@@ -1,0 +1,17 @@
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Infrastructure.deps.json
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Infrastructure.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Infrastructure.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Application.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Domain.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Application.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\bin\Debug\net10.0\SurveyManagement.Domain.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.AssemblyInfo.cs
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyMa.A4821D71.Up2Date
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\refint\SurveyManagement.Infrastructure.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\SurveyManagement.Infrastructure.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Infrastructure\obj\Debug\net10.0\ref\SurveyManagement.Infrastructure.dll

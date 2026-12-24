@@ -1,0 +1,15 @@
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\bin\Debug\net10.0\SurveyManagement.Application.deps.json
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\bin\Debug\net10.0\SurveyManagement.Application.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\bin\Debug\net10.0\SurveyManagement.Application.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\bin\Debug\net10.0\SurveyManagement.Domain.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\bin\Debug\net10.0\SurveyManagement.Domain.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.csproj.AssemblyReference.cache
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.AssemblyInfoInputs.cache
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.AssemblyInfo.cs
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.csproj.CoreCompileInputs.cache
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyMa.B563F6E8.Up2Date
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\refint\SurveyManagement.Application.dll
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\SurveyManagement.Application.pdb
+C:\Projects\SurveyManagement\src\SurveyManagement.Application\obj\Debug\net10.0\ref\SurveyManagement.Application.dll
