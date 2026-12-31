@@ -1,18 +1,21 @@
+
 using Microsoft.EntityFrameworkCore;
 using SurveyManagement.Application.Interfaces;
 using SurveyManagement.Domain.Entities;
 using SurveyManagement.Domain.Enums;
-using SurveyManagement.Infrastructure.Persistence;
+using SurveyManagement.Infrastructure.Persistence.DatabaseModels.Context;
+using DatabaseOrganizationRegistrationRequest =
+    SurveyManagement.Infrastructure.Persistence.DatabaseModels.Entities.OrganizationRegistrationRequest;
 
 namespace SurveyManagement.Infrastructure.Persistence.Repositories;
 
 public class OrganizationRegistrationRepository
     : IOrganizationRegistrationRepository
 {
-    private readonly ApplicationDbContext _context;
+    private readonly ScaffoldedDbContext _context;
 
     public OrganizationRegistrationRepository(
-        ApplicationDbContext context)
+        ScaffoldedDbContext context)
     {
         _context = context;
     }
@@ -35,7 +38,7 @@ public class OrganizationRegistrationRepository
         return await _context.OrganizationRegistrationRequests
             .AnyAsync(
                 request =>
-                    request.Status == RegistrationRequestStatus.Pending
+                    request.Status == RegistrationRequestStatus.Pending.ToString()
                     &&
                     (
                         request.RequestedSlug == requestedSlug
@@ -48,8 +51,22 @@ public class OrganizationRegistrationRepository
         OrganizationRegistrationRequest request,
         CancellationToken cancellationToken = default)
     {
+        var databaseRequest = new DatabaseOrganizationRegistrationRequest
+        {
+            Id = request.Id,
+            OrganizationName = request.OrganizationName,
+            RequestedSlug = request.RequestedSlug,
+            AdminFullName = request.AdminFullName,
+            AdminEmail = request.AdminEmail,
+            ContactPhone = request.ContactPhone,
+            Status = request.Status.ToString(),
+            SubmittedAtUtc = request.SubmittedAtUtc,
+            ReviewedAtUtc = request.ReviewedAtUtc,
+            ReviewNotes = request.ReviewNotes
+        };
+
         await _context.OrganizationRegistrationRequests
-            .AddAsync(request, cancellationToken);
+            .AddAsync(databaseRequest, cancellationToken);
 
         await _context.SaveChangesAsync(cancellationToken);
     }

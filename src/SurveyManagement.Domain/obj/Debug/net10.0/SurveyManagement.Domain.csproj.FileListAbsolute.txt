@@ -9,3 +9,16 @@ C:\Projects\SurveyManagement\src\SurveyManagement.Domain\obj\Debug\net10.0\Surve
 C:\Projects\SurveyManagement\src\SurveyManagement.Domain\obj\Debug\net10.0\refint\SurveyManagement.Domain.dll
 C:\Projects\SurveyManagement\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.pdb
 C:\Projects\SurveyManagement\src\SurveyManagement.Domain\obj\Debug\net10.0\ref\SurveyManagement.Domain.dll
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\bin\Debug\net10.0\SurveyManagement.Domain.deps.json
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\bin\Debug\net10.0\SurveyManagement.Domain.dll
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\bin\Debug\net10.0\SurveyManagement.Domain.pdb
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.AssemblyInfoInputs.cache
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.AssemblyInfo.cs
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.sourcelink.json
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.dll
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\refint\SurveyManagement.Domain.dll
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyManagement.Domain.pdb
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\ref\SurveyManagement.Domain.dll
+C:\Projects_Internal\Multi_Tenant_App_SW\src\SurveyManagement.Domain\obj\Debug\net10.0\SurveyMa.E6625857.Up2Date
